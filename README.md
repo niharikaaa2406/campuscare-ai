@@ -471,7 +471,7 @@ The current knowledge base contains fictional demonstration documents. Real depl
 
 A demonstration video showcasing CampusCare AI will be available here.
 
-**Demo Video:** `[ADD YOUTUBE UNLISTED OR GOOGLE DRIVE LINK HERE]`
+**Demo Video:** `https://youtu.be/n29nslM_o4w?si=7Y0HhYZO4wD6ePlA`
 
 The demonstration covers:
 
