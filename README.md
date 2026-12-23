@@ -20,6 +20,7 @@ The system combines conversational AI, knowledge-base retrieval, CRM contact man
 - [Configured AI Functions](#configured-ai-functions)
 - [Testing and Results](#testing-and-results)
 - [Limitations and Future Improvements](#limitations-and-future-improvements)
+- [Screenshots](#screenshots)
 - [Demo Video](#demo-video)
 - [Project Structure](#project-structure)
 
@@ -464,6 +465,26 @@ Kannada and Hinglish have been tested. Hindi and additional language scenarios r
 
 ### 9. Production Knowledge Base
 The current knowledge base contains fictional demonstration documents. Real deployment requires verified institutional policies and administrative information.
+
+---
+
+## Screenshots
+
+### Agent Configuration
+Knowledge base, model and temperature settings.
+
+![Agent configuration](screenshots/agent-config.png)
+
+### Multilingual Replies
+Attendance questions answered in Kannada and Hindi, followed by a Hinglish query. The first Kannada attempt returned a processing error; the retry succeeded.
+
+![Multilingual chat](screenshots/multilingual-chat.png)
+
+### Pending Request Reminder Workflow
+![Pending request reminder workflow](screenshots/pending-reminder.png)
+
+### Request Resolved Workflow
+![Request resolved workflow](screenshots/request-resolved.png)
 
 ---
 
